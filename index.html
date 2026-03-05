@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anvita Kotwal — Portfolio</title>
+  <meta name="description" content="Anvita Kotwal — Science student, visual artist, and animator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">Anvita Kotwal</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#awards">Awards</a>
+        <a href="#art">Art</a>
+        <a href="#animations">Animations</a>
+        <a href="#contact" class="nav-cta">Say Hello ✉️</a>
+      </div>
+      <button class="nav-menu-btn" id="menuBtn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile nav overlay -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">About</a>
+    <a href="#awards">Awards</a>
+    <a href="#art">Art</a>
+    <a href="#animations">Animations</a>
+    <a href="#contact">Say Hello ✉️</a>
+  </div>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="home">
+    <!-- Animated background blobs -->
+    <div class="hero-blobs" aria-hidden="true">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="blob blob-4"></div>
+      <div class="blob blob-5"></div>
+    </div>
+
+    <!-- Main hero text -->
+    <div class="hero-content">
+      <div class="hero-badge">✨ Science · Art · Animation</div>
+      <h1 class="hero-name">
+        <span class="name-first">Anvita</span>
+        <span class="name-last">Kotwal</span>
+      </h1>
+      <p class="hero-tagline">
+        Exploring the universe through <em>science</em>,<br>
+        and painting it through <em>art &amp; animation</em>.
+      </p>
+      <div class="hero-chips">
+        <span class="chip chip-lavender">🏆 Competition Winner</span>
+        <span class="chip chip-pink">🎨 Visual Artist</span>
+        <span class="chip chip-blue">🎬 Animator</span>
+        <span class="chip chip-mint">🔬 Science Student</span>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+
+    <!-- Floating stat cards -->
+    <div class="hero-floats" aria-hidden="true">
+      <div class="float-card float-1">
+        <div class="float-icon">🥇</div>
+        <div class="float-text">1st Place<br><small>Regional Science Fair</small></div>
+      </div>
+      <div class="float-card float-2">
+        <div class="float-icon">🎨</div>
+        <div class="float-text">50+<br><small>Artworks Created</small></div>
+      </div>
+      <div class="float-card float-3">
+        <div class="float-icon">🎬</div>
+        <div class="float-text">12+ Films<br><small>Animated</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-label">About Me</div>
+      <div class="about-grid">
+
+        <!-- Photo column -->
+        <div class="about-photo-col">
+          <div class="about-photo-frame">
+            <!--
+              TO ADD YOUR PHOTO:
+              Replace the placeholder below with:
+              <img src="images/anvita.jpg" alt="Anvita Kotwal" />
+            -->
+            <div class="photo-placeholder">
+              <span class="photo-emoji">👩‍🔬</span>
+              <p>Replace with your photo</p>
+              <small>Recommended: 4:5 portrait</small>
+            </div>
+          </div>
+          <div class="about-blob" aria-hidden="true"></div>
+        </div>
+
+        <!-- Text column -->
+        <div class="about-text-col">
+          <h2 class="section-title">Hello, I'm Anvita! <span class="wave">👋</span></h2>
+          <p class="body-text">
+            I'm a science student with a deep passion for exploring the natural world — and an equal love for creating art and animations that bring ideas to life. Whether I'm running a biology experiment, painting with watercolors, or animating a short film, I approach everything with curiosity and creativity.
+          </p>
+          <p class="body-text">
+            My journey has taken me through competitive science fairs, art exhibitions, and animation projects that merge my love of STEM with visual storytelling. I believe the best ideas live at the intersection of science and art.
+          </p>
+
+          <!-- Quick stat cards -->
+          <div class="stat-row">
+            <div class="stat-card">
+              <div class="stat-num">5+</div>
+              <div class="stat-label">Awards Won</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">50+</div>
+              <div class="stat-label">Artworks</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">12+</div>
+              <div class="stat-label">Animations</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ AWARDS ═══ -->
+  <section class="section section-tinted" id="awards">
+    <div class="container">
+      <div class="section-label">Recognition</div>
+      <h2 class="section-title">Competition <span class="text-gradient">Awards</span></h2>
+      <p class="section-sub">Achievements from science fairs, art competitions, and academic events.</p>
+
+      <div class="awards-grid">
+
+        <div class="award-card reveal">
+          <div class="award-icon award-gold">🥇</div>
+          <div class="award-body">
+            <div class="award-place">1st Place</div>
+            <h3 class="award-name">Regional Science Fair</h3>
+            <p class="award-desc">First place in biology for research on plant growth under UV light exposure.</p>
+            <div class="award-footer">
+              <span class="award-tag">Biology</span>
+              <span class="award-year">2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="award-card reveal">
+          <div class="award-icon award-silver">🥈</div>
+          <div class="award-body">
+            <div class="award-place">2nd Place</div>
+            <h3 class="award-name">State Art Competition</h3>
+            <p class="award-desc">Silver award for a watercolor series exploring the beauty of microscopic biology.</p>
+            <div class="award-footer">
+              <span class="award-tag">Visual Art</span>
+              <span class="award-year">2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="award-card reveal">
+          <div class="award-icon award-special">🏆</div>
+          <div class="award-body">
+            <div class="award-place">Best in Category</div>
+            <h3 class="award-name">Animation Film Festival</h3>
+            <p class="award-desc">Best animated short for "Mitosis" — a 2-min animation explaining cell division.</p>
+            <div class="award-footer">
+              <span class="award-tag">Animation</span>
+              <span class="award-year">2023</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="award-card reveal">
+          <div class="award-icon award-gold">✨</div>
+          <div class="award-body">
+            <div class="award-place">1st Place</div>
+            <h3 class="award-name">National Essay Competition</h3>
+            <p class="award-desc">Top essay on the ethics of CRISPR gene editing in modern medicine.</p>
+            <div class="award-footer">
+              <span class="award-tag">Science Writing</span>
+              <span class="award-year">2023</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="award-card reveal">
+          <div class="award-icon award-bronze">🥉</div>
+          <div class="award-body">
+            <div class="award-place">3rd Place</div>
+            <h3 class="award-name">District Math Olympiad</h3>
+            <p class="award-desc">Placed 3rd in district-level mathematics olympiad for applied calculus problems.</p>
+            <div class="award-footer">
+              <span class="award-tag">Mathematics</span>
+              <span class="award-year">2023</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Placeholder "add more" card -->
+        <div class="award-card award-empty reveal">
+          <div class="award-add-inner">
+            <span class="award-add-icon">＋</span>
+            <p>Add your next award here</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ART GALLERY ═══ -->
+  <section class="section" id="art">
+    <div class="container">
+      <div class="section-label">Creative Work</div>
+      <h2 class="section-title">Art <span class="text-gradient">Gallery</span></h2>
+      <p class="section-sub">Paintings, illustrations, and digital art.</p>
+
+      <!-- Filter buttons -->
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="watercolor">Watercolor</button>
+        <button class="filter-btn" data-filter="digital">Digital</button>
+        <button class="filter-btn" data-filter="sketch">Sketches</button>
+      </div>
+
+      <!-- Gallery grid -->
+      <!-- TO ADD REAL IMAGES: replace .gallery-swatch divs with <img src="..." alt="..."> -->
+      <div class="gallery-grid">
+
+        <div class="gallery-item tall reveal" data-cat="watercolor">
+          <div class="gallery-swatch" style="background: linear-gradient(145deg, #fde8f0 0%, #e8d5f5 50%, #c9b8e8 100%);">
+            <div class="gallery-ph-text"><span>🎨</span><p>Watercolor 1</p><small>Add your image</small></div>
+          </div>
+          <div class="gallery-caption"><h4>Microscopic Beauty</h4><span>Watercolor · 2024</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-cat="digital">
+          <div class="gallery-swatch" style="background: linear-gradient(145deg, #b8d4f0 0%, #c9b8e8 100%);">
+            <div class="gallery-ph-text"><span>💻</span><p>Digital Art 1</p></div>
+          </div>
+          <div class="gallery-caption"><h4>Digital Dreamscape</h4><span>Digital · 2024</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-cat="sketch">
+          <div class="gallery-swatch" style="background: linear-gradient(145deg, #b8e8d4 0%, #b8d4f0 100%);">
+            <div class="gallery-ph-text"><span>✏️</span><p>Sketch 1</p></div>
+          </div>
+          <div class="gallery-caption"><h4>Botanical Study</h4><span>Pencil · 2024</span></div>
+        </div>
+
+        <div class="gallery-item wide reveal" data-cat="watercolor">
+          <div class="gallery-swatch" style="background: linear-gradient(145deg, #f5b8d0 0%, #fde8f0 60%, #ede8f7 100%);">
+            <div class="gallery-ph-text"><span>🌸</span><p>Watercolor Panorama</p></div>
+          </div>
+          <div class="gallery-caption"><h4>Floral Panorama</h4><span>Watercolor · 2023</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-cat="digital">
+          <div class="gallery-swatch" style="background: linear-gradient(145deg, #ede8f7 0%, #f5b8d0 100%);">
+            <div class="gallery-ph-text"><span>🌌</span><p>Digital Art 2</p></div>
+          </div>
+          <div class="gallery-caption"><h4>Space Symphony</h4><span>Digital · 2023</span></div>
+        </div>
+
+        <div class="gallery-item tall reveal" data-cat="sketch">
+          <div class="gallery-swatch" style="background: linear-gradient(145deg, #e8f7f0 0%, #b8e8d4 100%);">
+            <div class="gallery-ph-text"><span>🔬</span><p>Scientific Illustration</p></div>
+          </div>
+          <div class="gallery-caption"><h4>Cell Study</h4><span>Illustration · 2023</span></div>
+        </div>
+
+      </div>
+
+      <div class="gallery-note">
+        💡 These are placeholder cards — replace each one with your actual artwork images!
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ANIMATIONS ═══ -->
+  <section class="section section-tinted" id="animations">
+    <div class="container">
+      <div class="section-label">Motion Work</div>
+      <h2 class="section-title">Animations <span class="text-gradient">&amp; Films</span></h2>
+      <p class="section-sub">Short films, animated explainers, and motion graphics.</p>
+
+      <div class="anim-grid">
+
+        <!-- Featured (wide) card -->
+        <div class="anim-card featured reveal">
+          <div class="anim-thumb" style="background: linear-gradient(135deg, #1e0a3c 0%, #6b3fa0 100%);">
+            <div class="play-btn">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="22" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"/>
+                <path d="M20 16l14 8-14 8V16z" fill="white"/>
+              </svg>
+            </div>
+            <div class="anim-badge">⭐ Featured</div>
+            <div class="anim-deco">🧬</div>
+          </div>
+          <div class="anim-info">
+            <h3>Mitosis — A Cell's Story</h3>
+            <p>A 2-minute hand-drawn animation explaining cell division. Created for the school science fair and won Best Animated Short.</p>
+            <div class="anim-tags">
+              <span class="anim-tag">Biology</span>
+              <span class="anim-tag">2D Animation</span>
+              <span class="anim-tag">Award Winner</span>
+            </div>
+            <!-- Replace # with actual link when ready -->
+            <a href="#" class="anim-watch-btn">▶ Watch Film</a>
+          </div>
+        </div>
+
+        <div class="anim-card reveal">
+          <div class="anim-thumb" style="background: linear-gradient(135deg, #0a1a3a, #1a4a80);">
+            <div class="play-btn small">
+              <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"/><path d="M20 16l14 8-14 8V16z" fill="white"/></svg>
+            </div>
+            <div class="anim-deco">🌌</div>
+          </div>
+          <div class="anim-info">
+            <h3>The Solar System</h3>
+            <p>An animated journey through the planets and their moons.</p>
+            <div class="anim-tags"><span class="anim-tag">Space</span><span class="anim-tag">Motion Graphics</span></div>
+            <a href="#" class="anim-watch-btn">▶ Watch</a>
+          </div>
+        </div>
+
+        <div class="anim-card reveal">
+          <div class="anim-thumb" style="background: linear-gradient(135deg, #0f2010, #2a5a18);">
+            <div class="play-btn small">
+              <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"/><path d="M20 16l14 8-14 8V16z" fill="white"/></svg>
+            </div>
+            <div class="anim-deco">🌱</div>
+          </div>
+          <div class="anim-info">
+            <h3>From Seed to Tree</h3>
+            <p>A time-lapse style animation of plant growth and photosynthesis.</p>
+            <div class="anim-tags"><span class="anim-tag">Botany</span><span class="anim-tag">2D Animation</span></div>
+            <a href="#" class="anim-watch-btn">▶ Watch</a>
+          </div>
+        </div>
+
+        <div class="anim-card reveal">
+          <div class="anim-thumb" style="background: linear-gradient(135deg, #2a0a18, #7a2050);">
+            <div class="play-btn small">
+              <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"/><path d="M20 16l14 8-14 8V16z" fill="white"/></svg>
+            </div>
+            <div class="anim-deco">🧪</div>
+          </div>
+          <div class="anim-info">
+            <h3>Chemistry in Motion</h3>
+            <p>Animated explanation of chemical reactions at the molecular level.</p>
+            <div class="anim-tags"><span class="anim-tag">Chemistry</span><span class="anim-tag">Educational</span></div>
+            <a href="#" class="anim-watch-btn">▶ Watch</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-glow" aria-hidden="true"></div>
+        <div class="section-label">Get in Touch</div>
+        <h2 class="section-title">Say <span class="text-gradient">Hello! 👋</span></h2>
+        <p class="contact-text">
+          Interested in my science projects, want to commission art, or just want to chat about the universe? My inbox is always open.
+        </p>
+        <div class="contact-btns">
+          <!-- Replace with actual email -->
+          <a href="mailto:anvita@example.com" class="cta-btn cta-primary">✉️ Send an Email</a>
+          <!-- Replace with actual Instagram link -->
+          <a href="#" class="cta-btn cta-secondary">📸 Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-name">Anvita Kotwal</div>
+        <div class="footer-sub">Science · Art · Animation</div>
+      </div>
+      <div class="footer-copy">Made with 💜 · 2025</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
